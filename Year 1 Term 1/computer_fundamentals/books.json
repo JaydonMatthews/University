@@ -1,0 +1,25 @@
+{
+"bookstore": [
+{
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "publishDate": "1997",
+    "price": 10.99
+},
+
+{
+    "title": "100% Unofficial Fortnite Guide Book 2026",
+    "author": "Farshore",
+    "publishDate": "2025",
+    "price": 7.99    
+},
+
+{
+    "title": "Minecraft: Blockpedia",
+    "author": "Mojang Ab",
+    "publishDate": "2021",
+    "price": 22.70
+}
+
+]
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<bookstore>
+<book>
+<title>Harry Potter and the
+Philosopher's Stone</title>
+<author>J.K. Rowling</author>
+<publishDate>1997</publishDate>
+<price>10.99</price>
+</book>
+
+<book>
+<title>100% Unofficial Fortnite Guide Book 2026</title>
+<author>Farshore</author>
+<publishDate>2025</publishDate>
+<price>7.99</price>
+</book>
+
+<book>
+<title>Minecraft: Blockpedia</title>
+<author>Mojang Ab</author>
+<publishDate>2021</publishDate>
+<price>22.70</price>
+</book>
+
+</bookstore>
